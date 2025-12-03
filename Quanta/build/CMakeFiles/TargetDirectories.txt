@@ -1,0 +1,3 @@
+/home/arushkandare/Arush/Projects/Banaye/Quanta/build/CMakeFiles/quanta.dir
+/home/arushkandare/Arush/Projects/Banaye/Quanta/build/CMakeFiles/edit_cache.dir
+/home/arushkandare/Arush/Projects/Banaye/Quanta/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+let x = 69;
+let y = 1;
+// This is a comment 
+/*
+    This is a multiline comment
+*/
+if (1) {
+    x = 10
+    exit(1);
+} elif (0) {
+    exit(2);
+} else {
+    exit(3);
+}  
